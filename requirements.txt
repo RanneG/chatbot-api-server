@@ -1,0 +1,16 @@
+# Chatbot core library
+chatbot-rag-core @ git+https://github.com/RanneG/chatbot-rag-core.git
+
+# Web framework
+flask>=3.0.0
+flask-cors>=4.0.0
+
+# Production server
+gunicorn>=21.0.0
+
+# Environment
+python-dotenv>=1.0.0
+
+# Monitoring (optional)
+prometheus-flask-exporter>=0.22.0
+

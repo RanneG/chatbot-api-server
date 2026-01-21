@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+
+# Documents (user-specific)
+documents/*
+!documents/.gitkeep
+
+# Docker
+*.log
+
+# OS
+.DS_Store
+
